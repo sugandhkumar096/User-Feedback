@@ -1,0 +1,341 @@
+body {
+  /* font-family: 'Inter', sans-serif; */
+  background-color: #4291df;
+  margin: 0;
+  color: #333;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-title {
+  font-size: 2.8em;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dashboard-subtitle {
+  font-size: 1.2em;
+  color: #6b7280;
+}
+
+.dashboard-link-section {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.dashboard-link-section:hover {
+  transform: translateY(-3px);
+}
+
+.section-title {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+.link-input-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.link-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+.link-input:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.copy-button {
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copy-button:hover {
+  background: linear-gradient(90deg, #4338ca, #7e22ce);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.message-settings {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.message-settings-info {
+  display: flex;
+  align-items: center;
+}
+
+.message-settings-icon {
+  font-size: 2.2em;
+  background: linear-gradient(135deg, #e0f2fe, #e0e7ff);
+  padding: 14px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.message-settings-title {
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.message-settings-desc {
+  font-size: 0.95em;
+  color: #6b7280;
+}
+
+.message-settings-toggle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.message-settings-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f5f5;
+  padding: 15px 15px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  margin: 10px auto;
+}
+
+.toggle-status {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Base Switch container */
+.toggle-switch {
+  position: relative;
+  width: 46px;
+  height: 24px;
+  background: #cbd5e1; /* gray-300 */
+  border-radius: 9999px;
+  transition: background 0.3s ease;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+/* Knob (thumb) */
+.toggle-switch::before {
+  content: "";
+  position: absolute;
+  top: 1.5px;
+  left: 2px;
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Active (checked) state – controlled by shadcn's data attribute */
+.toggle-switch[data-state="checked"] {
+  background: #8b5cf6; /* purple-500 */
+}
+
+/* Move knob to the right when ON */
+.toggle-switch[data-state="checked"]::before {
+  transform: translateX(22px);
+  box-shadow: 0 0 8px rgba(139, 92, 246, 0.6);
+}
+
+
+.separator {
+  margin: 40px 0;
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.share-thoughts-section {
+  background: linear-gradient(90deg, #f0fdf4, #dcfce7);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #d1fae5;
+}
+
+.share-title {
+  font-size: 1.5em;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: green;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.share-textarea {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  min-height: 140px;
+  resize: none;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+.share-textarea:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.share-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.post-button {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.post-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.suggest-button {
+  background: white;
+  border: 2px solid #a855f7;
+  color: #9333ea;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.suggest-button:hover {
+  background: #f5f3ff;
+}
+
+.messages-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.messages-title {
+  font-size: 1.6em;
+  font-weight: 600;
+}
+
+.refresh-button {
+  background: linear-gradient(90deg, #3b82f6, #6366f1);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.refresh-button:hover {
+  opacity: 0.9;
+}
+
+.messages-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.no-messages {
+  text-align: center;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.no-messages-icon {
+  font-size: 3.5em;
+  margin-bottom: 15px;
+}
+
+.no-messages-title {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.no-messages-desc {
+  color: #6b7280;
+  font-size: 1em;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .messages-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .link-input-wrapper {
+    flex-wrap: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 15px;
+  }
+}
